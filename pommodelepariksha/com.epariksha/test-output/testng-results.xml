@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T18:35:17 IST" name="Default suite" finished-at="2026-02-05T18:35:22 IST" duration-ms="5025">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T18:35:17 IST" name="Default test" finished-at="2026-02-05T18:35:22 IST" duration-ms="5025">
+      <class name="com.epariksha.practicetest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:34:50 IST" name="setUp" finished-at="2026-02-05T18:35:17 IST" duration-ms="27125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest()[pri:1, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:17 IST" name="loginTest" finished-at="2026-02-05T18:35:18 IST" duration-ms="724" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="createUserTest()[pri:2, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:18 IST" name="createUserTest" finished-at="2026-02-05T18:35:19 IST" duration-ms="1415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserTest -->
+        <test-method signature="createCourseTest()[pri:3, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:19 IST" name="createCourseTest" finished-at="2026-02-05T18:35:21 IST" duration-ms="1166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createCourseTest -->
+        <test-method signature="createModuleTest()[pri:4, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:21 IST" name="createModuleTest" finished-at="2026-02-05T18:35:21 IST" duration-ms="752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createModuleTest -->
+        <test-method signature="updateProfileTest()[pri:5, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:21 IST" name="updateProfileTest" finished-at="2026-02-05T18:35:22 IST" duration-ms="649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileTest -->
+        <test-method signature="logoutTest()[pri:6, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:22 IST" name="logoutTest" finished-at="2026-02-05T18:35:22 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.epariksha.practicetest@23348b5d]" started-at="2026-02-05T18:35:22 IST" name="tearDown" finished-at="2026-02-05T18:35:23 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.epariksha.practicetest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

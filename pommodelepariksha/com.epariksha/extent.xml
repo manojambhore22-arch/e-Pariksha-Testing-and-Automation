@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="ePariksha Suite">
+   <listeners>
+    <listener class-name="com.epariksha.extentRepo"/>
+</listeners>
+
+    <test name="ePariksha Tests">
+        <classes>
+            <class name="com.epariksha.practicetest"/>
+        </classes>
+    </test>
+</suite>
